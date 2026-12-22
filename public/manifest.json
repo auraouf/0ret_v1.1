@@ -1,0 +1,13 @@
+{
+  "name": "Retour Check",
+  "short_name": "Retour",
+  "description": "Check a customer's return history before you ship (COD, Algeria).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F6F7F4",
+  "theme_color": "#0B6B4F",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

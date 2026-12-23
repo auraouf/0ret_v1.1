@@ -1,6 +1,6 @@
 // TEMPLATE TEXT. Replace the placeholders below and have a lawyer review it before launch
 // (Algerian law 18-07 on personal data applies).
-export const APP_NAME = "Retour Check";
+export const APP_NAME = "0ret";
 export const CONTACT_EMAIL = "contact@your-domain.dz";
 export const UPDATED = "2026-12-22";
 

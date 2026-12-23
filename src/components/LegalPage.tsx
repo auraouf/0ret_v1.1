@@ -8,7 +8,7 @@ export default function LegalPage({ kind }: { kind: "terms" | "privacy" }) {
   const doc = LEGAL[kind][lang];
   return (
     <article className="mx-auto max-w-2xl space-y-5 px-4 py-10">
-      <Link href="/" className="text-sm font-semibold text-brand underline">← Retour Check</Link>
+      <Link href="/" className="text-sm font-semibold text-brand underline">← 0ret</Link>
       <h1 className="text-3xl font-extrabold tracking-tight">{doc.title}</h1>
       <p className="text-xs text-slate-500">{UPDATED}</p>
       {doc.sections.map(([h, p]) => (

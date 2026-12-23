@@ -2,6 +2,8 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { FormEvent, ReactNode, useEffect, useState } from "react";
+import { Logo, Wordmark } from "@/components/Logo";
+import Splash from "@/components/Splash";
 import { supabase, USE_MOCK_DATA } from "@/lib/data";
 import { LangProvider, useLang } from "@/lib/i18n";
 
@@ -26,7 +28,7 @@ function AuthGate({ children }: { children: ReactNode }) {
     return () => data.subscription.unsubscribe();
   }, []);
 
-  if (!ready) return null;
+  if (!ready) return <Splash />;
   if (path === "/terms" || path === "/privacy") return <>{children}</>; // readable before signing up
   if (signedIn && !recovery) return <>{children}</>;
 
@@ -68,7 +70,7 @@ function AuthGate({ children }: { children: ReactNode }) {
 
   return (
     <form onSubmit={submit} className="mx-auto mt-16 max-w-sm space-y-3 px-4">
-      <h1 className="mb-4 text-3xl font-extrabold tracking-tight">Retour Check</h1>
+      <div className="mb-6 flex flex-col items-center gap-3"><Logo size={60} /><Wordmark className="text-4xl" /></div>
       {!recovery && <input className="field" type="email" required autoComplete="email" placeholder={t("email")} value={email} onChange={(e) => setEmail(e.target.value)} />}
       {(recovery || mode !== "forgot") && (
         <input className="field" type="password" required autoComplete={mode === "signin" ? "current-password" : "new-password"}

@@ -1,13 +1,51 @@
 {
-  "name": "Retour Check",
-  "short_name": "Retour",
-  "description": "Check a customer's return history before you ship (COD, Algeria).",
+  "id": "/",
+  "name": "0ret",
+  "short_name": "0ret",
+  "description": "Check a customer's return history before you ship.",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
-  "background_color": "#F6F7F4",
-  "theme_color": "#0B6B4F",
+  "orientation": "portrait",
+  "background_color": "#F2F4F7",
+  "theme_color": "#0A7A5A",
+  "lang": "fr",
+  "categories": [
+    "business",
+    "productivity"
+  ],
   "icons": [
-    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Quick Check",
+      "url": "/"
+    },
+    {
+      "name": "Add client",
+      "url": "/add"
+    },
+    {
+      "name": "My orders",
+      "url": "/orders"
+    }
   ]
 }
